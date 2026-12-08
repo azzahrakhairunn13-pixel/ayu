@@ -45,7 +45,7 @@ export default async function handler(req, res) {
     key,
     modelUtama: process.env.GEMINI_MODEL,
     batasMs: 26000,
-    perCobaMs: 11000
+    perCobaMs: 7000
   });
 
   const body = { jawaban: hasil.jawaban };

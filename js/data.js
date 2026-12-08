@@ -32,11 +32,11 @@ const DATA = {
 
   // ---------- PRE-TEST dan POST-TEST (a = indeks jawaban benar, mulai dari 0) ----------
   PRETEST: [
-    { q: "Apa yang sebaiknya dilakukan pertama kali sebelum mencari informasi?", o: ["Langsung mengetik di mesin pencari", "Menentukan apa yang ingin dicari", "Membuka banyak tab sekaligus"], a: 1, e: "Pertanyaan yang jelas mengarahkan pilihan kata kunci." },
-    { q: "Kata kunci paling tepat untuk mencari penyebab banjir di Jakarta adalah...", o: ["banjir", "penyebab banjir Jakarta", "Jakarta"], a: 1, e: "Kata kunci yang spesifik menghasilkan pencarian yang lebih tepat." },
-    { q: "Tanda kutip \"...\" pada pencarian berfungsi untuk...", o: ["Menghapus hasil pencarian", "Mencari frasa persis", "Mencari gambar saja"], a: 1, e: "Tanda kutip mencari kata sesuai urutan yang ditulis." },
-    { q: "Ciri sumber informasi yang bisa dipercaya adalah...", o: ["Penulis dan tanggal terbit jelas", "Banyak iklan", "Judul memakai huruf kapital semua"], a: 0, e: "Penulis dan tanggal membuat sumber bisa dilacak." },
-    { q: "Pencarian \"jaguar -mobil\" bertujuan untuk...", o: ["Mengecualikan kata \"mobil\"", "Menambah kata \"mobil\"", "Mengurutkan hasil"], a: 0, e: "Tanda minus membuang hasil yang memuat kata tersebut." }
+    { q: "Dina ingin mencari rumus luas permukaan tabung beserta contoh soalnya melalui mesin pencari. Kata kunci (keyword) yang paling efektif dan spesifik untuk diketikkan Dina adalah ....", o: ["A. cara menghitung bangun ruang di matematika", "B. rumus luas permukaan tabung contoh soal smp", "C. pelajaran matematika kelas 9 semester 2 lengkap"], a: 1, e: "Pertanyaan yang jelas mengarahkan pilihan kata kunci." },
+    { q: "Andi ingin mencari artikel khusus tentang persamaan kuadrat di internet agar hasil pencarian tidak tercampur dengan persamaan linear. Operator pencarian yang tepat digunakan Andi adalah ....", o: ["A. persamaan * kuadrat", "persamaan -kuadrat", "C. Persamaan kuadrat"], a: 1, e: "Kata kunci yang spesifik menghasilkan pencarian yang lebih tepat." },
+    { q: "Kata kunci paling tepat untuk mencari soal bilangan berpangkat tanpa memunculkan materi bentuk akar adalah ....", o: ["A. bilangan berpangkat +akar", "B. bilangan berpangkat -akar", "C. bilangan berpangkat * akar"], a: 1, e: "Tanda kutip mencari kata sesuai urutan yang ditulis." },
+    { q: "Rina mendapat tugas menghitung luas permukaan kubus yang panjang rusuknya 5 cm. Agar cepat menemukan rumus yang tepat dari situs belajar terpercaya, kata kunci yang paling efektif diketikkan Rina adalah... ", o: ["A. cara membuat kubus dari kertas karton", "B. rumus luas permukaan kubus contoh soal smp", "C. benda berbentuk kubus di lingkungan sekolah"], a: 0, e: "Penulis dan tanggal membuat sumber bisa dilacak." },
+    { q: "Doni mencari rumus volume balok di buku elektronik resmi dan menemukan V = P x L x T. Jika kotak pensil Doni berukuran panjang 10 cm, lebar 4 cm, dan tinggi 3 cm, maka volume kotak pensil tersebut adalah", o: ["A. 17 cm", "B. 40 cm", "C. 120 cm"], a: 0, e: "Tanda minus membuang hasil yang memuat kata tersebut." }
   ],
   POSTTEST: [
     { q: "Kamu ingin tahu cara kerja vaksin. Kata kunci yang paling tepat adalah...", o: ["vaksin", "cara kerja vaksin", "vaksin dokter"], a: 1, e: "Kata kunci mencerminkan pertanyaan yang ingin dijawab." },
